@@ -30,7 +30,7 @@ This project focuses on helping university students select courses optimally to 
 
 ## 📁 Project Report
 The full project report is available in the repository:
-- `ProjectReport_CSE246.pdf`
+- `ProjectReport(cse246)_Optimal University Course Advising`
 
 ## 👨‍🎓 Course Information
 - **Course:** Algorithm (CSE 246)
